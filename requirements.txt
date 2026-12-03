@@ -1,0 +1,6 @@
+# 路线 B（scripts/wm_remove.py）依赖
+numpy>=1.23
+opencv-python>=4.8
+
+# 系统没装 ffmpeg 时的兜底（有系统 ffmpeg 可不装）
+imageio-ffmpeg>=0.4.9

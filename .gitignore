@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# 本地素材与中间产物（体积大、且常含他人版权内容）
+*.mp4
+*.mov
+*.mkv
+*.npy
+*.npz
+out/
+tmp/
+_*.mp4
+
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# 平台本地安装状态（发布时不该带）
+_skillhub_meta.json
